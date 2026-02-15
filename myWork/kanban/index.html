@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>kanban | Omar Laouini</title>
+  </head>
+  <body>
+    <div class="container">
+      <div
+        class="to-do"
+        id="drop1"
+        ondragover="allowDrop(event)"
+        ondrop="drop(event)"
+      >
+        <h4>TO DO</h4>
+        <div draggable="true" id="dragItem" ondragstart="drag(event)">
+          <p>Drag me</p>
+        </div>
+      </div>
+      <div
+        class="doing"
+        id="drop2"
+        ondrop="drop(event)"
+        ondragover="allowDrop(event)"
+      >
+        <h4>DOING</h4>
+      </div>
+      <div
+        class="done"
+        id="drop3"
+        ondragover="allowDrop(event)"
+        ondrop="drop(event)"
+      >
+        <h4>DONE</h4>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
